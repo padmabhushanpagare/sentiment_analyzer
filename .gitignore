@@ -25,6 +25,7 @@ data/*.parquet
 version 2/*.npy
 version 2/*.npz
 *.npy
+*.keras
 
 # Ignore numpy arrays and pickle files
 *.npy
