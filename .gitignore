@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# data files
+data/*.csv
+data/*.xlsx
+data/*.parquet
+*.csv
+*.zip
+
+# large files
+version 2/*.npy
+version 2/*.npz
+*.npy
+
+# Ignore numpy arrays and pickle files
+*.npy
+*.npz
+*.pkl
+
+# Ignore model weights
+*.h5
+*.pt
+*.pth
+*.joblib
+
+# Streamlit cache
+.streamlit/
+
+# gradio cache
+.gradio/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+"version 2/tfidf_vectors.npy" 

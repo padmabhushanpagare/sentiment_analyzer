@@ -1,0 +1,19 @@
+name: sentiment-analyzer
+channels: 
+  - defaults
+  - conda-forge
+dependencies:
+  - python = 3.11
+  - kaggle
+  - pandas
+  - matplotlib
+  - seaborn
+  - wordcloud 
+  - textblob
+  - ipykernel
+  - jupyterlab
+  - pip
+  - pip:
+      - streamlit
+      - gradio
+      - flask
